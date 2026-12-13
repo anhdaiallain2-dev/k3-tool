@@ -1,13 +1,14 @@
 name: K3 Predictor
 on:
   schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
+    # 12h UTC = 19h tối giờ Việt Nam
+    - cron: '0 12 * * *' 
+  workflow_dispatch: # Vẫn giữ nút bấm chạy bằng tay để bạn test
 
 jobs:
-  run:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 65 # Tự hủy nếu chạy quá 65 phút
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
