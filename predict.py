@@ -11,7 +11,13 @@ URL_HISTORY  = f"{BASE}/GetHistoryIssuePage.json"
 TG_TOKEN = "9290368843:AAEbiXm18NAN6z-pWRZ2URdxnC0FcDvdSxQ" 
 TG_CHAT  = "7630150407" 
 
-H = {"User-Agent": "Mozilla/5.0"}
+H = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Origin": "https://82vn.com",
+    "Referer": "https://82vn.com/"
+}
 
 # TỰ ĐỘNG DỪNG SAU 1 TIẾNG (3600 giây)
 STOP_AT = time.time() + 3600 
